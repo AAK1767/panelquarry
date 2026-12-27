@@ -1,13 +1,13 @@
-# Vyse Comics
+# PanelQuarry
 
-A community extension repository for [VyseTV](https://gitlab.com/ayman707-ux/vysetv). Install one manifest to add 22 manga and comic sources to **Manga**.
+An independent community extension pack compatible with VyseTV. Install one manifest to add 22 manga and comic sources to **Manga**. [VyseTV](https://gitlab.com/ayman707-ux/vysetv)
 
 ## Install
 
 Paste this URL into **Settings → Addons**.
 
 ```text
-https://raw.githubusercontent.com/AAK1767/vyse-comics/main/manifest.json
+https://raw.githubusercontent.com/AAK1767/panelquarry/main/manifest.json
 ```
 
 In **Manga**, open **See all** on a source's shelf to search that source. Use **Settings → Addons → Catalogs to browse** to choose which sources appear. Updates use the same manifest URL.
