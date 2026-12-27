@@ -1,0 +1,274 @@
+{
+  "name": "VyseTV Comics",
+  "scrapers": [
+    {
+      "id": "readcomicsonlinelol",
+      "name": "Read Comics Online (.lol)",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "xoxocomics",
+      "name": "XOXO Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "comichubfree",
+      "name": "ComicHubFree",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "ocecomic",
+      "name": "OceComic",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "internetarchivecomics",
+      "name": "Internet Archive Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"recent","name":"Recent Additions","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "comicfury",
+      "name": "ComicFury",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "comicskingdom",
+      "name": "Comics Kingdom",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"comics-a-z","name":"Comics A–Z","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "theduckwebcomics",
+      "name": "The Duck Webcomics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "tapas",
+      "name": "Tapas",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"featured","name":"Featured","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "comicstudio",
+      "name": "Comic Studio",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"featured","name":"Featured","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "xkcd",
+      "name": "xkcd",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "explosm",
+      "name": "Cyanide & Happiness",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "smbc",
+      "name": "Saturday Morning Breakfast Cereal",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "oatmeal",
+      "name": "The Oatmeal",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"popular","name":"Popular","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "loadingartist",
+      "name": "Loading Artist",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "darklegacycomics",
+      "name": "Dark Legacy Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "existentialcomics",
+      "name": "Existential Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "egscomics",
+      "name": "El Goonish Shive",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "extrafabulouscomics",
+      "name": "Extra Fabulous Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "exocomics",
+      "name": "Extra Ordinary Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "reallifecomics",
+      "name": "Real Life Comics",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"archive","name":"Archive","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    },
+    {
+      "id": "swordscomic",
+      "name": "Swords",
+      "version": "1.0.0",
+      "filename": "providers.js",
+      "supportedTypes": ["comic"],
+      "resources": ["catalog","meta","stream"],
+      "catalogs": [
+        {"id":"latest","name":"Latest","type":"comic"},
+        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+      ]
+    }
+  ]
+}
