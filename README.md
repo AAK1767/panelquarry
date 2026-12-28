@@ -1,6 +1,6 @@
 # PanelQuarry
 
-An independent community extension pack compatible with VyseTV. Install one manifest to add 22 manga and comic sources to **Manga**. [VyseTV](https://gitlab.com/ayman707-ux/vysetv)
+An independent manga and comic scraper list compatible with VyseTV. Its `manifest.json` adds 22 sources with English content to **Manga**. [VyseTV](https://gitlab.com/ayman707-ux/vysetv)
 
 ## Install
 

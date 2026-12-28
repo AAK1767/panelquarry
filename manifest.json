@@ -1,12 +1,14 @@
 {
   "name": "PanelQuarry",
+  "description": "Independent VyseTV scraper list with 22 manga and comic sources.",
   "scrapers": [
     {
       "id": "readcomicsonlinelol",
       "name": "Read Comics Online (.lol)",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"popular","name":"Popular","type":"comic"},
@@ -19,7 +21,8 @@
       "name": "XOXO Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"popular","name":"Popular","type":"comic"},
@@ -32,7 +35,8 @@
       "name": "ComicHubFree",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"popular","name":"Popular","type":"comic"},
@@ -45,7 +49,8 @@
       "name": "OceComic",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -58,7 +63,8 @@
       "name": "Internet Archive Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"recent","name":"Recent Additions","type":"comic"},
@@ -70,7 +76,8 @@
       "name": "ComicFury",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"popular","name":"Popular","type":"comic"},
@@ -82,7 +89,8 @@
       "name": "Comics Kingdom",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"comics-a-z","name":"Comics A–Z","type":"comic"},
@@ -94,7 +102,8 @@
       "name": "The Duck Webcomics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"popular","name":"Popular","type":"comic"},
@@ -106,7 +115,8 @@
       "name": "Tapas",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"featured","name":"Featured","type":"comic"},
@@ -118,7 +128,8 @@
       "name": "Comic Studio",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"featured","name":"Featured","type":"comic"},
@@ -130,7 +141,8 @@
       "name": "xkcd",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -142,7 +154,8 @@
       "name": "Cyanide & Happiness",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -154,7 +167,8 @@
       "name": "Saturday Morning Breakfast Cereal",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -166,7 +180,8 @@
       "name": "The Oatmeal",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -179,7 +194,8 @@
       "name": "Loading Artist",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -191,7 +207,8 @@
       "name": "Dark Legacy Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -203,7 +220,8 @@
       "name": "Existential Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -215,7 +233,8 @@
       "name": "El Goonish Shive",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -227,7 +246,8 @@
       "name": "Extra Fabulous Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -239,7 +259,8 @@
       "name": "Extra Ordinary Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
@@ -251,7 +272,8 @@
       "name": "Real Life Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"archive","name":"Archive","type":"comic"},
@@ -263,7 +285,8 @@
       "name": "Swords",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic"],
+      "supportedTypes": ["comic", "manga"],
+      "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
         {"id":"latest","name":"Latest","type":"comic"},
