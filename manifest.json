@@ -1,19 +1,20 @@
 {
   "name": "PanelQuarry",
-  "description": "Independent VyseTV scraper list with 22 manga and comic sources.",
+  "description": "Independent manga and comic extension pack for VyseTV with 22 English-language sources in a Nuvio-style scraper list.",
   "scrapers": [
     {
       "id": "readcomicsonlinelol",
       "name": "Read Comics Online (.lol)",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -21,13 +22,14 @@
       "name": "XOXO Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -35,13 +37,14 @@
       "name": "ComicHubFree",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -49,13 +52,14 @@
       "name": "OceComic",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -63,12 +67,13 @@
       "name": "Internet Archive Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"recent","name":"Recent Additions","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"recent","name":"Recent Additions","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -76,12 +81,13 @@
       "name": "ComicFury",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -89,12 +95,13 @@
       "name": "Comics Kingdom",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"comics-a-z","name":"Comics A–Z","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"comics-a-z","name":"Comics A–Z","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -102,12 +109,13 @@
       "name": "The Duck Webcomics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -115,12 +123,13 @@
       "name": "Tapas",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"featured","name":"Featured","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"featured","name":"Featured","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -128,12 +137,13 @@
       "name": "Comic Studio",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"featured","name":"Featured","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"featured","name":"Featured","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -141,12 +151,13 @@
       "name": "xkcd",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -154,12 +165,13 @@
       "name": "Cyanide & Happiness",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -167,12 +179,13 @@
       "name": "Saturday Morning Breakfast Cereal",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -180,13 +193,14 @@
       "name": "The Oatmeal",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"popular","name":"Popular","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"popular","name":"Popular","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -194,12 +208,13 @@
       "name": "Loading Artist",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -207,12 +222,13 @@
       "name": "Dark Legacy Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -220,12 +236,13 @@
       "name": "Existential Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -233,12 +250,13 @@
       "name": "El Goonish Shive",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -246,12 +264,13 @@
       "name": "Extra Fabulous Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -259,12 +278,13 @@
       "name": "Extra Ordinary Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -272,12 +292,13 @@
       "name": "Real Life Comics",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"archive","name":"Archive","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"archive","name":"Archive","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     },
     {
@@ -285,12 +306,13 @@
       "name": "Swords",
       "version": "1.0.0",
       "filename": "providers.js",
-      "supportedTypes": ["comic", "manga"],
+      "enabled": true,
+      "supportedTypes": ["manga"],
       "contentLanguage": ["en"],
       "resources": ["catalog","meta","stream"],
       "catalogs": [
-        {"id":"latest","name":"Latest","type":"comic"},
-        {"id":"search","name":"Search","type":"comic","extra":[{"name":"search","isRequired":true}]}
+        {"id":"latest","name":"Latest","type":"manga"},
+        {"id":"search","name":"Search","type":"manga","extra":[{"name":"search","isRequired":true}]}
       ]
     }
   ]
